@@ -1,0 +1,24 @@
+OOPS :
+======
+Class & Object :
+================
+
+* Object - Oriented Programming (OOP) is a Programming Paradiagram
+  that uses "objects" to design applications
+
+* And computer program oop allows for modeling real - world scenarios
+
+* Using class and objects.
+
+Class is a blue print for creating objects , attributes,method
+
+class = logical entity [ ARHITECH ]
+object = real entity   [ REAL HOME ]
+
+
+Class Class_name:                ## class
+           
+            pass ## information  ## coding information
+            
+reference_name = class_name()    ## creation of  object
+

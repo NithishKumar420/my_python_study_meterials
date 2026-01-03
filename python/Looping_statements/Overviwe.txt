@@ -1,0 +1,40 @@
+LOOPING STSTEMENTS
+==================
+
+
+*FOR LOOP:
+     
+     * ITERATING OVER A RANGE
+
+     * INTERATING OVER A STRING
+
+
+*WHILE LOOP
+      
+      * BREAK
+      * CONTINUE
+
+*NESTED LOOP
+
+
+WHAT IS LOOPING STATEMENTS
+
+ * Looping Statements are used to repeat a block of code 
+   multiple times - untill a certain condition is met or a specific 
+   number of iteration
+
+
+WHAT IS RANGE
+
+ * RANGE() is keyword in python and its a function used 
+   to generate a sequence of number
+
+RANGE(start,stop,step) 
+
+ * start -> the number to start from (default = 0)
+
+ * stop-> the number to stop before
+
+ * step -> the different b/w each number (default = 1)
+
+ 

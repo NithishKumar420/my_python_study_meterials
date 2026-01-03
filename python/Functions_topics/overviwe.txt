@@ -1,0 +1,32 @@
+
+Functions in python
+===================
+
+* intoduction to Functions
+* defining function
+* calling function
+* function parameters
+* varianle length arguements
+* return statements
+
+
+intoduction to function
+========================
+
+* a function is a block of code that performs a specific tasks
+* the functions help in organizeing code , resusing code and improve
+
+steps to follow:
+===============
+
+def function_name (parameters):
+  ## Function_body
+
+  return expression
+
+
+* def = keyword
+* function_name = can be any as a letters
+* (parameters) = passing values
+* Function_body
+* return expression

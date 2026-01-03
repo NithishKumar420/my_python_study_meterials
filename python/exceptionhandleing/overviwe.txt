@@ -1,0 +1,19 @@
+UNDERSTAND EXCEPTION:
+=====================
+
+Exception handling in python allows you to handle the errors gracefully and take coorrectiove 
+actions without stopping execution of the program
+
+
+Syntax:
+========
+
+Try , Except , Else , Final Block
+
+## WHAT ARE EXCEPTION ?
+=======================
+
+* Zerodivisionerror : dividing by Zerodivisionerror
+* Filenotfounderror : file not filefound
+* valueerror        : invalid valueerror
+* typeerror         : invalid type ......etc

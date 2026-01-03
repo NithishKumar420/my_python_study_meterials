@@ -1,0 +1,13 @@
+variables:
+==========
+
+*variables are like containers used to store information in a program.
+
+*you can use them to save numbers,text or other data
+
+*and use them later
+
+*example:
+
+    [variable] = [values]
+    bottle = water

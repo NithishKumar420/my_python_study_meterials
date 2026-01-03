@@ -1,0 +1,45 @@
+TOPICS:
+=======
+
+* LISTS
+* SETS
+* TUPLE
+* DICTIONARYS
+
+--------------------,
+
+*LISTS:
+=======
+
+
+*INTRODUCTION TO LISTS
+*CREATING A LISTS
+*ACCESSING LIST ELEMENTS
+*MODIFYING LIST ELEMENTS
+*LIST METHODS
+*SLICING LIST
+*ITERATION OVER LIST
+*LIST COMPHERHENSIONS
+*NESTED LIST
+
+
+INTRODUCTION TO LIST:
+=====================
+
+*Orderd : 
+     *Items in a list  are ordered, that means each items has a 
+      specific positions or index that starts from 0 (zero-based index)
+
+*MUTABLE [Changeable]:
+   *List can be modified after creation. you can change,addor remove Items
+
+*ALLOW DUPLICATES:
+    *List can store duplicate value . [EXAMPLE[1,2,3,4,4]]
+
+*HETROGENEOUS:
+    *A list can store different types of data ,like integers,strings,
+    floats....etc in the same list
+
+*
+*
+*

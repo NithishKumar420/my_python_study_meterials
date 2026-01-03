@@ -1,0 +1,51 @@
+TRANSACTION ID,DATE,PRODUCT CATEGORY,PRODUCT NAME,UNITS SOLD,UNIT PRICE,TOTAL REVENUE,REGION,PAYMENT METHOD
+TXN1000,2024-02-17,Home & Kitchen,Toaster,13,24.56,319.28,East,Credit Card
+TXN1001,2024-07-07,Home & Kitchen,Vacuum Cleaner,10,374.06,3740.6,North,Credit Card
+TXN1002,2024-06-17,Toys,Doll,18,310.13,5582.34,East,Bank Transfer
+TXN1003,2024-08-24,Sports,Running Shoes,6,52.7,316.2,South,Credit Card
+TXN1004,2025-01-26,Electronics,Headphones,19,475.84,9040.96,East,Credit Card
+TXN1005,2024-06-01,Sports,Yoga Mat,2,172.49,344.98,West,Debit Card
+TXN1006,2024-02-03,Toys,Doll,9,320.46,2884.14,Central,Bank Transfer
+TXN1007,2024-08-20,Toys,Lego Set,15,462.24,6933.6,West,PayPal
+TXN1008,2025-07-23,Home & Kitchen,Coffee Maker,13,121.96,1585.48,West,Credit Card
+TXN1009,2025-06-16,Clothing,T-Shirt,4,57.4,229.6,South,Cash
+TXN1010,2025-08-23,Clothing,Jacket,9,313.12,2818.08,Central,Bank Transfer
+TXN1011,2025-04-05,Clothing,Jacket,13,183.84,2389.92,East,Bank Transfer
+TXN1012,2025-02-14,Clothing,Sneakers,10,205.1,2051.0,Central,Bank Transfer
+TXN1013,2024-11-22,Clothing,T-Shirt,5,174.04,870.2,West,Debit Card
+TXN1014,2024-01-12,Sports,Football,14,449.26,6289.64,North,Debit Card
+TXN1015,2024-09-23,Home & Kitchen,Coffee Maker,13,250.04,3250.52,South,Cash
+TXN1016,2025-09-10,Toys,Action Figure,2,265.07,530.14,South,Debit Card
+TXN1017,2024-02-05,Toys,Action Figure,20,231.84,4636.8,South,Cash
+TXN1018,2024-06-26,Books,Novel,10,201.16,2011.6,North,Debit Card
+TXN1019,2025-03-25,Sports,Dumbbells,1,81.37,81.37,Central,Debit Card
+TXN1020,2025-01-26,Electronics,Headphones,6,442.5,2655.0,East,PayPal
+TXN1021,2025-06-18,Electronics,Smartwatch,5,329.0,1645.0,Central,Bank Transfer
+TXN1022,2024-12-30,Toys,Board Game,10,384.54,3845.4,West,Bank Transfer
+TXN1023,2024-12-05,Home & Kitchen,Toaster,4,364.6,1458.4,North,Debit Card
+TXN1024,2025-06-02,Electronics,Headphones,6,471.29,2827.74,South,PayPal
+TXN1025,2025-04-11,Sports,Dumbbells,14,342.78,4798.92,South,Cash
+TXN1026,2025-04-06,Toys,Board Game,4,491.72,1966.88,Central,Credit Card
+TXN1027,2024-02-27,Sports,Tennis Racket,14,75.34,1054.76,East,Debit Card
+TXN1028,2025-07-13,Books,Biography,16,444.68,7114.88,East,Debit Card
+TXN1029,2024-03-21,Home & Kitchen,Microwave,2,455.01,910.02,Central,Debit Card
+TXN1030,2024-02-24,Sports,Tennis Racket,19,245.11,4657.09,West,Bank Transfer
+TXN1031,2024-03-14,Books,Novel,15,319.91,4798.65,East,Cash
+TXN1032,2025-01-17,Toys,Puzzle,16,438.13,7010.08,West,Credit Card
+TXN1033,2024-02-21,Toys,Doll,6,199.3,1195.8,Central,Credit Card
+TXN1034,2025-01-18,Home & Kitchen,Toaster,17,16.47,279.99,North,Debit Card
+TXN1035,2025-06-14,Toys,Doll,8,175.75,1406.0,South,Debit Card
+TXN1036,2024-12-05,Toys,Action Figure,5,124.69,623.45,West,Credit Card
+TXN1037,2024-01-22,Books,Comics,6,217.84,1307.04,Central,Debit Card
+TXN1038,2024-10-12,Electronics,Headphones,1,20.43,20.43,South,Credit Card
+TXN1039,2024-12-22,Toys,Lego Set,18,459.69,8274.42,Central,Credit Card
+TXN1040,2024-07-04,Books,Comics,16,346.1,5537.6,North,Debit Card
+TXN1041,2024-07-14,Books,Textbook,3,20.51,61.53,Central,PayPal
+TXN1042,2024-11-25,Home & Kitchen,Toaster,3,274.21,822.63,South,Bank Transfer
+TXN1043,2024-07-09,Electronics,Laptop,10,368.01,3680.1,West,Cash
+TXN1044,2024-09-07,Electronics,Tablet,6,16.81,100.86,East,Credit Card
+TXN1045,2024-08-22,Home & Kitchen,Vacuum Cleaner,1,251.42,251.42,South,Debit Card
+TXN1046,2025-07-05,Books,Comics,13,89.92,1168.96,North,Debit Card
+TXN1047,2025-03-28,Sports,Football,19,146.13,2776.47,Central,Credit Card
+TXN1048,2024-09-23,Electronics,Headphones,2,223.04,446.08,South,Cash
+TXN1049,2025-07-01,Home & Kitchen,Blender,8,261.95,2095.6,North,Credit Card
